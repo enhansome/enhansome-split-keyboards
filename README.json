@@ -109,7 +109,7 @@
             "open_issues": 592,
             "owner": "qmk",
             "repo": "qmk_firmware",
-            "stars": 20844,
+            "stars": 20843,
             "topics": [
               "atmel-avr",
               "c",
@@ -265,7 +265,7 @@
             "open_issues": 16,
             "owner": "foostan",
             "repo": "crkbd",
-            "stars": 7772,
+            "stars": 7773,
             "topics": [
               "ergonomic-keyboard",
               "keyboard",
@@ -297,7 +297,7 @@
             "open_issues": 592,
             "owner": "qmk",
             "repo": "qmk_firmware",
-            "stars": 20844,
+            "stars": 20843,
             "topics": [
               "atmel-avr",
               "c",
@@ -388,7 +388,7 @@
             "open_issues": 592,
             "owner": "qmk",
             "repo": "qmk_firmware",
-            "stars": 20844,
+            "stars": 20843,
             "topics": [
               "atmel-avr",
               "c",
@@ -425,7 +425,7 @@
             "open_issues": 592,
             "owner": "qmk",
             "repo": "qmk_firmware",
-            "stars": 20844,
+            "stars": 20843,
             "topics": [
               "atmel-avr",
               "c",
@@ -462,7 +462,7 @@
             "open_issues": 592,
             "owner": "qmk",
             "repo": "qmk_firmware",
-            "stars": 20844,
+            "stars": 20843,
             "topics": [
               "atmel-avr",
               "c",
@@ -719,7 +719,7 @@
             "open_issues": 23,
             "owner": "kata0510",
             "repo": "Lily58",
-            "stars": 2318,
+            "stars": 2321,
             "topics": []
           },
           "first_seen": "2026-08-28T05:58:29.552Z"
@@ -844,11 +844,11 @@
             "id": 64177015,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-10-12T13:41:09Z",
+            "last_commit": "2026-11-30T14:01:07Z",
             "open_issues": 40,
             "owner": "kitspace",
             "repo": "awesome-electronics",
-            "stars": 8408,
+            "stars": 8414,
             "topics": [
               "altium",
               "awesome",
@@ -878,7 +878,7 @@
             "open_issues": 22,
             "owner": "ruiqimao",
             "repo": "keyboard-pcb-guide",
-            "stars": 4996,
+            "stars": 4998,
             "topics": []
           },
           "first_seen": "2026-08-28T05:58:29.552Z"
@@ -1021,11 +1021,11 @@
                 "id": 64177015,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-10-12T13:41:09Z",
+                "last_commit": "2026-11-30T14:01:07Z",
                 "open_issues": 40,
                 "owner": "kitspace",
                 "repo": "awesome-electronics",
-                "stars": 8408,
+                "stars": 8414,
                 "topics": [
                   "altium",
                   "awesome",
@@ -1055,7 +1055,7 @@
                 "open_issues": 22,
                 "owner": "ruiqimao",
                 "repo": "keyboard-pcb-guide",
-                "stars": 4996,
+                "stars": 4998,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:58:29.552Z"
@@ -1137,7 +1137,7 @@
                     "open_issues": 592,
                     "owner": "qmk",
                     "repo": "qmk_firmware",
-                    "stars": 20844,
+                    "stars": 20843,
                     "topics": [
                       "atmel-avr",
                       "c",
@@ -1168,7 +1168,7 @@
                     "open_issues": 25,
                     "owner": "qmk",
                     "repo": "qmk_toolbox",
-                    "stars": 3129,
+                    "stars": 3130,
                     "topics": [
                       "atmel",
                       "avr",
@@ -1194,7 +1194,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:09:29.406Z",
+    "last_updated": "2026-12-01T10:25:26.298Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of ergonomic split keyboards ⌨",
@@ -1206,7 +1206,7 @@
       "open_issues": 36,
       "owner": "diimdeep",
       "repo": "awesome-split-keyboards",
-      "stars": 5907,
+      "stars": 5908,
       "topics": [
         "ergonomic-keyboard",
         "hardware",
